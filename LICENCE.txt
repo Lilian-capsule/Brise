@@ -1,0 +1,21 @@
+LICENCE D'UTILISATION DE BRISE
+
+Copyright (c) 2026 l'auteur de Brise. Tous droits réservés.
+
+1. Tu peux installer et utiliser Brise gratuitement, sur autant de PC que tu
+   veux.
+
+2. Tu peux partager le lien de la page officielle. Sans accord écrit de
+   l'auteur, tu ne peux pas vendre Brise, le redistribuer, ni en diffuser une
+   version modifiée.
+
+3. Brise est fourni tel quel, sans garantie. Dans les limites permises par la
+   loi, l'auteur n'est pas responsable des dommages liés à son utilisation.
+
+4. Les services en ligne utilisés par certains widgets ont leurs propres
+   conditions et peuvent s'arrêter à tout moment.
+
+5. Cette licence ne retire aucun des droits que la loi te donne.
+
+Les versions futures pourront avoir d'autres conditions. Celles-ci restent
+valables pour la version avec laquelle elles sont fournies.
